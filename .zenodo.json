@@ -1,0 +1,12 @@
+{
+  "title": "Data and code for: Monitoring-Based Estimation of Hidden Curtailment Losses in Zero-Export Rooftop Photovoltaic Systems: Evidence from an 18-System Fleet",
+  "upload_type": "dataset",
+  "description": "Hourly monitoring and weather data of 18 rooftop photovoltaic systems in Thailand and the Python code used to estimate hidden zero-export curtailment, with the results of the validation tests, for the article submitted to IEEE Access.",
+  "creators": [
+    {"name": "Katruksa, Sooppasek", "affiliation": "Eastern Asia University"},
+    {"name": "Jiriwibhakorn, Somchat", "affiliation": "King Mongkut's Institute of Technology Ladkrabang"}
+  ],
+  "keywords": ["curtailment", "zero export", "photovoltaic systems", "monitoring data", "pvlib", "self-consumption"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}

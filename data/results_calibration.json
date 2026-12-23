@@ -1,0 +1,8 @@
+{
+ "loss_ref": {
+  "mean": 0.7588519842680674,
+  "min": 0.749,
+  "max": 0.768
+ },
+ "note": "lumped loss factor fitted at 10 deg tilt facing south on reference systems C1 and C2, Table II"
+}

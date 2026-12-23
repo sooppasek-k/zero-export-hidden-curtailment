@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the dataset and the article."
+title: "Data and code for: Monitoring-Based Estimation of Hidden Curtailment Losses in Zero-Export Rooftop Photovoltaic Systems: Evidence from an 18-System Fleet"
+type: dataset
+authors:
+  - family-names: Katruksa
+    given-names: Sooppasek
+    affiliation: Eastern Asia University
+  - family-names: Jiriwibhakorn
+    given-names: Somchat
+    affiliation: King Mongkut's Institute of Technology Ladkrabang
+doi: 10.5281/zenodo.XXXXXXX
+license: CC-BY-4.0
+keywords: [curtailment, zero export, photovoltaic systems, monitoring data, pvlib]
+preferred-citation:
+  type: article
+  title: "Monitoring-Based Estimation of Hidden Curtailment Losses in Zero-Export Rooftop Photovoltaic Systems: Evidence from an 18-System Fleet"
+  authors:
+    - family-names: Katruksa
+      given-names: Sooppasek
+    - family-names: Jiriwibhakorn
+      given-names: Somchat
+  journal: IEEE Access
+  year: 2026
